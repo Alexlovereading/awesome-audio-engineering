@@ -85,6 +85,7 @@
 - [OBS Studio](https://obsproject.com/) – Open-source software for live streaming and broadcasting.
 - [QLab](https://qlab.app/) – Audio, video, and show control software for live performances.
 - [Mixing Station](https://mixingstation.app/) – Remote control app for digital mixing consoles.
+- [SoundboardTap](https://soundboardtap.com/) – Browser-based procedural Web Audio API soundboard and 12-pad SFX synth studio (376 presets, 20 synth archetypes, zero external MP3s) with offline 44.1kHz 16-bit stereo WAV export.
 
 ## Acoustics & Room Analysis
 
